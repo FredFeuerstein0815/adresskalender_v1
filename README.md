@@ -4,3 +4,7 @@ Man kann Adressen anlegen, bearbeiten und löschen.
 Man kann Termine anlegen, bearbeiten und löschen.  
 Nicht eingeloggte Benutzer können Termine sehen, aber keine Orte oder Inhalte der Termine.  
 ![Adresskalender](https://github.com/FredFeuerstein0815/adresskalender_v1/blob/main/nicht_eingeloggt_adresskalender.png)
+  
+Nicht direkt in Internet stellen!  
+Siehe liesmich.txt und sicherheitshinweise.txt  
+Passwörter ändern, lange und starke Passwörter nehmen!  
