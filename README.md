@@ -14,3 +14,4 @@ Nicht eingeloggte Benutzer können Termine sehen, aber keine Orte oder Inhalte d
 Zum anlegen eines neuen Termins einfach auf eine Uhrzeit im Kalender klicken.  
 Kalenderwoche anzeigen.  
 Persönliche Nachrichten von Benutzer zu Benutzer mit Benachrichtigung.  
+Vollmond-Anzeige im Kalender.  
