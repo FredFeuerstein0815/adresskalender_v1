@@ -1,7 +1,8 @@
 Adresskalender mit Flask, Werkzeug und MariaDB.  
 
 ![Adresskalender](https://github.com/FredFeuerstein0815/adresskalender_v1/blob/main/nicht_eingeloggt_adresskalender.png)
-  
+
+Zum lokal testen, das # in der letzten Zeile in app.py entfernen.  
 Nicht direkt in Internet stellen!  Waitress und z.B. Apache als reverse proxy nehmen!  
 Siehe liesmich.txt und sicherheitshinweise.txt  
 Passwörter ändern, lange und starke Passwörter nehmen!  
